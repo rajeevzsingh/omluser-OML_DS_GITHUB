@@ -99,7 +99,7 @@
         "hasTitle" : false,
         "message" : [
           "%script",
-          "CREATE TABLE SAMPLE_GRADE",
+          "CREATE TABLE SAMPLE_GRADE2",
           "  AS (SELECT name, score, finalgrade FROM GRADE WHERE score > 90);"
         ],
         "selectedVisualization" : "raw",
@@ -137,7 +137,7 @@
         "hasTitle" : false,
         "message" : [
           "%script",
-          "select * from SAMPLE_GRADE;"
+          "select * from SAMPLE_GRADE2;"
         ],
         "selectedVisualization" : "raw",
         "visualizationConfig" : null,
@@ -176,7 +176,7 @@
           "%sql",
           "select *",
           "  from table(pyqTableEval(",
-          "        inp_nam => 'SAMPLE_GRADE',   ",
+          "        inp_nam => 'SAMPLE_GRADE2',   ",
           "        par_lst => '{\"oml_input_type\":\"pandas.DataFrame\"}',",
           "        out_fmt => '{\"NAME\":\"varchar2(7)\",\"DIFF\":\"number\"}',",
           "        scr_name => 'grade_ret_df'));"
